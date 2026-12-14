@@ -128,7 +128,7 @@ const TIERS = [
   { id:'park',    label:'🛝 놀이터·키즈',  sm:'🛝 놀이터·키즈', icon:'park', cat:'park',
     subs:[['근린공원·놀이터','근린공원·놀이터'],['키즈카페','키즈카페']] },
   { id:'kids',    label:'🚗 나들이',       sm:'🚗 나들이', icon:'kids', cat:'kids',
-    subs:[['1h','1시간 내'],['2h','1~2시간 내'],['3h','2~3시간'],['indoor','복합몰·실내']] },
+    subs:[['1h','1시간 내'],['2h','1~2시간 내'],['indoor','복합몰·실내']] },
   { id:'events',  label:'🎉 축제·공연',    sm:'🎉 축제·공연',   icon:'ev', cat:'events', subs:[] },
   { id:'deal',    label:'🎁 내주변할인',   sm:'🎁 내주변할인',  icon:'gift', cat:'deal',
     subs:[['live','🔥 이벤트 중'],['beauty','뷰티·생활'],
@@ -172,16 +172,16 @@ const GROUP_TITLE = {
   fit_public:'공공체육 · 수영', fit_gym:'헬스 · PT', fit_yoga:'요가 · 필라테스',
   fit_golf:'골프 · 스크린골프', fit_martial:'태권도 · 무예',
   park_play:'근린공원 · 놀이터', park_kids:'키즈카페 · 실내놀이터', mart_market:'전통시장 · 5일장',
-  '1h':'울산광역시청에서 차로 1시간 이내', '2h':'울산광역시청에서 차로 1시간 ~ 2시간', '3h':'울산광역시청에서 차로 2시간 ~ 3시간'
+  '1h':'울산광역시청에서 차로 1시간 이내', '2h':'울산광역시청에서 차로 1시간 ~ 2시간'
 };
 const BLOCKS = {
   all:['clinic','pharm','mart_big','mart_small','mart_market','mart_cvs','mart_life','fit_public','fit_gym','fit_yoga','fit_golf','fit_martial',
-       'park_play','park_kids','1h','2h','3h'],
+       'park_play','park_kids','1h','2h'],
   clinic:['clinic','pharm'],
   mart:['mart_big','mart_small','mart_market','mart_cvs','mart_life'],
   fitness:['fit_public','fit_gym','fit_yoga','fit_golf','fit_martial'],
   park:['park_play','park_kids'],
-  kids:['1h','2h','3h'],
+  kids:['1h','2h'],
   events:[],
   deal:[],
   bus:[]
@@ -194,7 +194,7 @@ const state = { tier:'clinic', sub:'all', evm:'all', evt:'all', q:'', pos:null, 
 /* 나들이 유형 칩 — 거리(state.sub)와 따로 두고 AND로 조합한다
    1h/2h/3h/indoor(state.sub) × museum·theme·water·nature·history·etc(state.kt) */
 const KID_BANDS = [['all','전체','전체'],['1h','🚗 1시간 내','1시간 내'],['2h','🚗 1~2시간','1~2시간'],
-  ['3h','🚗 2~3시간','2~3시간'],['indoor','🏠 실내','실내']];
+  ['indoor','🏠 실내','실내']];
 const KID_TYPES = [['all','전체 유형'],['nature','🌿 공원·자연·숲'],['museum','🏛️ 박물관·전시'],
   ['history','🏯 역사·전통'],['water','🌊 바다·계곡'],['theme','🎡 체험·동물'],['etc','📍 명소·기타']];
 const KID_BAND_MAP = {}, KID_TYPE_MAP = {};
@@ -338,7 +338,7 @@ function squash(s){ return norm(s).replace(/\s+/g,''); }
 
 function haystack(o){
   if (isKid(o)){
-    const band = o.band === '1h' ? '1시간 내 60분 이내' : (o.band === '3h' ? '2~3시간 3시간 내 180분' : '1~2시간 2시간 내 90분');
+    const band = o.band === '1h' ? '1시간 내 60분 이내' : '1~2시간 2시간 내 120분';
     return norm([o.n, o.region, o.age, o.desc, o.fee, o.hours, o.tags, band, '아이나들이 나들이'].join(' '));
   }
   if (isPark(o)){
