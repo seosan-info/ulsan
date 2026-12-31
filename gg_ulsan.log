@@ -1,0 +1,156 @@
+[write] guide/           울산광역시 생활정보 총정리 — 야간병원·약국, 마트 휴무일, 놀이터·키즈카페, 아이랑 갈만한곳 | 울산광역시
+[write] guide/hospital/  울산광역시 야간병원·휴일 문 여는 병원·소아과·약국 (1,716곳) | 울산광역시 생활정보
+[write] guide/mart/      울산광역시 대형마트 휴무일·동네 마트·편의점 (1,630곳) | 울산광역시 생활정보
+[write] guide/sports/    울산광역시 헬스장·요가·수영·태권도·공공체육시설 (1,120곳) | 울산광역시 생활정보
+[write] guide/kids/      울산광역시 키즈카페·실내놀이터·공원·물놀이장 (392곳) | 울산광역시 생활정보
+[write] guide/trip/      울산광역시 아이랑 갈만한곳 — 무료 나들이·실내 체험 198곳 (차로 2시간 안) | 울산광역시 생활정보
+[write] guide/event/     울산광역시 이번 주 축제·주말 행사·어린이 공연 18건 (2026년 12월~2027년 2월) | 울산광역시 생활정보
+[write] guide/deal/      울산광역시 동네 할인·이벤트 72개 브랜드 164건 (2026년 12월) | 지점 1,263곳
+[write] guide/bus/       울산광역시 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 울산광역시 생활정보
+[write] guide/dong/      울산광역시 동·읍·면별 생활정보 67곳 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보
+[write] guide/dong/sinjeong-dong/ (동·읍·면)
+[write] guide/dong/samsan-dong/ (동·읍·면)
+[write] guide/dong/dal-dong/ (동·읍·면)
+[write] guide/dong/mugeo-dong/ (동·읍·면)
+[write] guide/dong/beomseo-eup/ (동·읍·면)
+[write] guide/dong/jeonha-dong/ (동·읍·면)
+[write] guide/dong/eonyang-eup/ (동·읍·면)
+[write] guide/dong/bangeo-dong/ (동·읍·면)
+[write] guide/dong/yaeum-dong/ (동·읍·면)
+[write] guide/dong/hwajeong-dong/ (동·읍·면)
+[write] guide/dong/onyang-eup/ (동·읍·면)
+[write] guide/dong/namoe-dong/ (동·읍·면)
+[write] guide/dong/taehwa-dong/ (동·읍·면)
+[write] guide/dong/seobu-dong/ (동·읍·면)
+[write] guide/dong/samnam-eup/ (동·읍·면)
+[write] guide/dong/ok-dong/ (동·읍·면)
+[write] guide/dong/hogye-dong/ (동·읍·면)
+[write] guide/dong/onsan-eup/ (동·읍·면)
+[write] guide/dong/maegok-dong/ (동·읍·면)
+[write] guide/dong/ilsan-dong/ (동·읍·면)
+[write] guide/dong/bangu-dong/ (동·읍·면)
+[write] guide/dong/sincheon-dong/ (동·읍·면)
+[write] guide/dong/ujeong-dong/ (동·읍·면)
+[write] guide/dong/cheongryang-eup/ (동·읍·면)
+[write] guide/dong/dongbu-dong/ (동·읍·면)
+[write] guide/dong/hwabong-dong/ (동·읍·면)
+[write] guide/dong/songjeong-dong/ (동·읍·면)
+[write] guide/dong/yeonam-dong/ (동·읍·면)
+[write] guide/dong/jinjang-dong/ (동·읍·면)
+[write] guide/dong/sanha-dong/ (동·읍·면)
+[write] guide/dong/seongan-dong/ (동·읍·면)
+[write] guide/dong/cheongok-dong/ (동·읍·면)
+[write] guide/dong/daun-dong/ (동·읍·면)
+[write] guide/dong/boksan-dong/ (동·읍·면)
+[write] guide/dong/okgyo-dong/ (동·읍·면)
+[write] guide/dong/yugok-dong/ (동·읍·면)
+[write] guide/dong/seongnam-dong/ (동·읍·면)
+[write] guide/dong/myeongchon-dong/ (동·읍·면)
+[write] guide/dong/ungchon-myeon/ (동·읍·면)
+[write] guide/dong/seosaeng-myeon/ (동·읍·면)
+[write] guide/dong/seo-dong/ (동·읍·면)
+[write] guide/dong/yangjeong-dong/ (동·읍·면)
+[write] guide/dong/yaksa-dong/ (동·읍·면)
+[write] guide/dong/jungsan-dong/ (동·읍·면)
+[write] guide/dong/sangbuk-myeon/ (동·읍·면)
+[write] guide/dong/sangan-dong/ (동·읍·면)
+[write] guide/dong/hakseong-dong/ (동·읍·면)
+[write] guide/dong/yeompo-dong/ (동·읍·면)
+[write] guide/dong/haksan-dong/ (동·읍·면)
+[write] guide/dong/seonam-dong/ (동·읍·면)
+[write] guide/dong/dudong-myeon/ (동·읍·면)
+[write] guide/dong/duwang-dong/ (동·읍·면)
+[write] guide/dong/jeongja-dong/ (동·읍·면)
+[write] guide/dong/hyomun-dong/ (동·읍·면)
+[write] guide/dong/janghyeon-dong/ (동·읍·면)
+[write] guide/dong/samdong-myeon/ (동·읍·면)
+[write] guide/dong/dong-dong/ (동·읍·면)
+[write] guide/dong/jujeon-dong/ (동·읍·면)
+[write] guide/dong/duseo-myeon/ (동·읍·면)
+[write] guide/dong/yeocheon-dong/ (동·읍·면)
+[write] guide/dong/gyo-dong/ (동·읍·면)
+[write] guide/dong/dalcheon-dong/ (동·읍·면)
+[write] guide/dong/dangsa-dong/ (동·읍·면)
+[write] guide/dong/sinmyeong-dong/ (동·읍·면)
+[write] guide/dong/guyu-dong/ (동·읍·면)
+[write] guide/dong/maeam-dong/ (동·읍·면)
+[write] guide/dong/sanggae-dong/ (동·읍·면)
+[sitemap] /workspace/cycle0101a/ulsan/sitemap.xml ← 77개 guide URL (동·읍·면 67곳 포함)
+{'path': '/guide/', 'bytes': 27554, 'text_len': 4999, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 75, 'parents': 1, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 생활정보 총정리 — 야간병원·약국, 마트 휴무일, 놀이터·키즈카페, 아이랑 갈만한곳 | 울산광역시', 'canonical': 'https://today-local.com/ulsan/guide/'}
+{'path': '/guide/hospital/', 'bytes': 1702111, 'text_len': 332161, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 6877, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 야간병원·휴일 문 여는 병원·소아과·약국 (1,716곳) | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/hospital/'}
+{'path': '/guide/mart/', 'bytes': 1268380, 'text_len': 148471, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 5676, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 대형마트 휴무일·동네 마트·편의점 (1,630곳) | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/mart/'}
+{'path': '/guide/sports/', 'bytes': 944503, 'text_len': 100801, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 4052, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 헬스장·요가·수영·태권도·공공체육시설 (1,120곳) | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/sports/'}
+{'path': '/guide/kids/', 'bytes': 415740, 'text_len': 36517, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1287, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 키즈카페·실내놀이터·공원·물놀이장 (392곳) | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/kids/'}
+{'path': '/guide/trip/', 'bytes': 237268, 'text_len': 23708, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 421, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 아이랑 갈만한곳 — 무료 나들이·실내 체험 198곳 (차로 2시간 안) | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/trip/'}
+{'path': '/guide/event/', 'bytes': 51976, 'text_len': 6838, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 83, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 이번 주 축제·주말 행사·어린이 공연 18건 (2026년 12월~2027년 2월) | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/event/'}
+{'path': '/guide/deal/', 'bytes': 781481, 'text_len': 109174, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 4504, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 동네 할인·이벤트 72개 브랜드 164건 (2026년 12월) | 지점 1,263곳', 'canonical': 'https://today-local.com/ulsan/guide/deal/'}
+{'path': '/guide/bus/', 'bytes': 683748, 'text_len': 239833, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 224, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/bus/'}
+{'path': '/guide/dong/', 'bytes': 27020, 'text_len': 3631, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 92, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 동·읍·면별 생활정보 67곳 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/'}
+{'path': '/guide/dong/sinjeong-dong/', 'bytes': 269914, 'text_len': 51873, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1025, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 신정동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/sinjeong-dong/'}
+{'path': '/guide/dong/samsan-dong/', 'bytes': 266761, 'text_len': 55437, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 973, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 삼산동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/samsan-dong/'}
+{'path': '/guide/dong/dal-dong/', 'bytes': 207198, 'text_len': 38997, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 800, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 달동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/dal-dong/'}
+{'path': '/guide/dong/mugeo-dong/', 'bytes': 184935, 'text_len': 34516, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 690, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 무거동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/mugeo-dong/'}
+{'path': '/guide/dong/beomseo-eup/', 'bytes': 203345, 'text_len': 39824, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 726, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 범서읍 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/beomseo-eup/'}
+{'path': '/guide/dong/jeonha-dong/', 'bytes': 147461, 'text_len': 26954, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 560, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 전하동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/jeonha-dong/'}
+{'path': '/guide/dong/eonyang-eup/', 'bytes': 157275, 'text_len': 30940, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 554, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 언양읍 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/eonyang-eup/'}
+{'path': '/guide/dong/bangeo-dong/', 'bytes': 133346, 'text_len': 22379, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 515, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 방어동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/bangeo-dong/'}
+{'path': '/guide/dong/yaeum-dong/', 'bytes': 136932, 'text_len': 25332, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 496, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 야음동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/yaeum-dong/'}
+{'path': '/guide/dong/hwajeong-dong/', 'bytes': 111628, 'text_len': 19464, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 432, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 화정동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/hwajeong-dong/'}
+{'path': '/guide/dong/onyang-eup/', 'bytes': 119417, 'text_len': 22211, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 429, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 온양읍 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/onyang-eup/'}
+{'path': '/guide/dong/namoe-dong/', 'bytes': 111645, 'text_len': 20842, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 414, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 남외동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/namoe-dong/'}
+{'path': '/guide/dong/taehwa-dong/', 'bytes': 101275, 'text_len': 18376, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 372, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 태화동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/taehwa-dong/'}
+{'path': '/guide/dong/seobu-dong/', 'bytes': 97466, 'text_len': 17331, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 356, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 서부동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/seobu-dong/'}
+{'path': '/guide/dong/samnam-eup/', 'bytes': 90508, 'text_len': 15132, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 321, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 삼남읍 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/samnam-eup/'}
+{'path': '/guide/dong/ok-dong/', 'bytes': 85938, 'text_len': 15270, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 323, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 옥동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/ok-dong/'}
+{'path': '/guide/dong/hogye-dong/', 'bytes': 90837, 'text_len': 16278, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 331, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 호계동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/hogye-dong/'}
+{'path': '/guide/dong/onsan-eup/', 'bytes': 91958, 'text_len': 17517, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 322, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 온산읍 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/onsan-eup/'}
+{'path': '/guide/dong/maegok-dong/', 'bytes': 86072, 'text_len': 15336, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 315, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 매곡동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/maegok-dong/'}
+{'path': '/guide/dong/ilsan-dong/', 'bytes': 76468, 'text_len': 12881, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 281, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 일산동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/ilsan-dong/'}
+{'path': '/guide/dong/bangu-dong/', 'bytes': 72814, 'text_len': 12657, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 265, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 반구동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/bangu-dong/'}
+{'path': '/guide/dong/sincheon-dong/', 'bytes': 70165, 'text_len': 11859, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 259, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 신천동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/sincheon-dong/'}
+{'path': '/guide/dong/ujeong-dong/', 'bytes': 70762, 'text_len': 12095, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 266, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 우정동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/ujeong-dong/'}
+{'path': '/guide/dong/cheongryang-eup/', 'bytes': 68612, 'text_len': 12148, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 240, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 청량읍 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/cheongryang-eup/'}
+{'path': '/guide/dong/dongbu-dong/', 'bytes': 57934, 'text_len': 8674, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 218, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 동부동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/dongbu-dong/'}
+{'path': '/guide/dong/hwabong-dong/', 'bytes': 66009, 'text_len': 11267, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 242, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 화봉동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/hwabong-dong/'}
+{'path': '/guide/dong/songjeong-dong/', 'bytes': 69512, 'text_len': 12823, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 241, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 송정동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/songjeong-dong/'}
+{'path': '/guide/dong/yeonam-dong/', 'bytes': 53403, 'text_len': 7761, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 198, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 연암동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/yeonam-dong/'}
+{'path': '/guide/dong/jinjang-dong/', 'bytes': 59410, 'text_len': 9047, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 222, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 진장동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/jinjang-dong/'}
+{'path': '/guide/dong/sanha-dong/', 'bytes': 56536, 'text_len': 9110, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 204, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 산하동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/sanha-dong/'}
+{'path': '/guide/dong/seongan-dong/', 'bytes': 56970, 'text_len': 9290, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 214, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 성안동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/seongan-dong/'}
+{'path': '/guide/dong/cheongok-dong/', 'bytes': 56436, 'text_len': 9378, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 207, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 천곡동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/cheongok-dong/'}
+{'path': '/guide/dong/daun-dong/', 'bytes': 50577, 'text_len': 7909, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 187, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 다운동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/daun-dong/'}
+{'path': '/guide/dong/boksan-dong/', 'bytes': 49013, 'text_len': 7301, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 179, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 복산동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/boksan-dong/'}
+{'path': '/guide/dong/okgyo-dong/', 'bytes': 49883, 'text_len': 8459, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 180, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 옥교동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/okgyo-dong/'}
+{'path': '/guide/dong/yugok-dong/', 'bytes': 44975, 'text_len': 6463, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 169, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 유곡동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/yugok-dong/'}
+{'path': '/guide/dong/seongnam-dong/', 'bytes': 51761, 'text_len': 9163, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 185, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 성남동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/seongnam-dong/'}
+{'path': '/guide/dong/myeongchon-dong/', 'bytes': 46978, 'text_len': 7781, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 170, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 명촌동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/myeongchon-dong/'}
+{'path': '/guide/dong/ungchon-myeon/', 'bytes': 43281, 'text_len': 6378, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 159, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 웅촌면 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/ungchon-myeon/'}
+{'path': '/guide/dong/seosaeng-myeon/', 'bytes': 43971, 'text_len': 6912, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 157, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 서생면 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/seosaeng-myeon/'}
+{'path': '/guide/dong/seo-dong/', 'bytes': 36289, 'text_len': 4867, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 140, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 서동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/seo-dong/'}
+{'path': '/guide/dong/yangjeong-dong/', 'bytes': 38903, 'text_len': 5720, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 144, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 양정동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/yangjeong-dong/'}
+{'path': '/guide/dong/yaksa-dong/', 'bytes': 41810, 'text_len': 7011, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 148, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 약사동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/yaksa-dong/'}
+{'path': '/guide/dong/jungsan-dong/', 'bytes': 38813, 'text_len': 5622, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 144, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 중산동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/jungsan-dong/'}
+{'path': '/guide/dong/sangbuk-myeon/', 'bytes': 35421, 'text_len': 4957, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 122, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 상북면 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/sangbuk-myeon/'}
+{'path': '/guide/dong/sangan-dong/', 'bytes': 36428, 'text_len': 5433, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 130, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 상안동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/sangan-dong/'}
+{'path': '/guide/dong/hakseong-dong/', 'bytes': 34453, 'text_len': 4815, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 128, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 학성동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/hakseong-dong/'}
+{'path': '/guide/dong/yeompo-dong/', 'bytes': 33315, 'text_len': 4624, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 121, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 염포동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/yeompo-dong/'}
+{'path': '/guide/dong/haksan-dong/', 'bytes': 34772, 'text_len': 5518, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 125, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 학산동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/haksan-dong/'}
+{'path': '/guide/dong/seonam-dong/', 'bytes': 28969, 'text_len': 3705, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 110, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 선암동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/seonam-dong/'}
+{'path': '/guide/dong/dudong-myeon/', 'bytes': 25985, 'text_len': 3283, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 93, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 두동면 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/dudong-myeon/'}
+{'path': '/guide/dong/duwang-dong/', 'bytes': 21638, 'text_len': 2355, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 78, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 두왕동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/duwang-dong/'}
+{'path': '/guide/dong/jeongja-dong/', 'bytes': 23078, 'text_len': 2949, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 85, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 정자동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/jeongja-dong/'}
+{'path': '/guide/dong/hyomun-dong/', 'bytes': 19167, 'text_len': 1895, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 67, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 효문동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/hyomun-dong/'}
+{'path': '/guide/dong/janghyeon-dong/', 'bytes': 19804, 'text_len': 2256, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 70, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 장현동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/janghyeon-dong/'}
+{'path': '/guide/dong/samdong-myeon/', 'bytes': 17838, 'text_len': 1803, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 64, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 삼동면 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/samdong-myeon/'}
+{'path': '/guide/dong/dong-dong/', 'bytes': 16006, 'text_len': 1352, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 61, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 동동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/dong-dong/'}
+{'path': '/guide/dong/jujeon-dong/', 'bytes': 18461, 'text_len': 2022, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 64, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 주전동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/jujeon-dong/'}
+{'path': '/guide/dong/duseo-myeon/', 'bytes': 16535, 'text_len': 1625, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 60, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울주 두서면 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/duseo-myeon/'}
+{'path': '/guide/dong/yeocheon-dong/', 'bytes': 16178, 'text_len': 1400, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 59, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 여천동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/yeocheon-dong/'}
+{'path': '/guide/dong/gyo-dong/', 'bytes': 15359, 'text_len': 1310, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 56, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 교동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/gyo-dong/'}
+{'path': '/guide/dong/dalcheon-dong/', 'bytes': 16912, 'text_len': 1764, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 59, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 달천동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/dalcheon-dong/'}
+{'path': '/guide/dong/dangsa-dong/', 'bytes': 15078, 'text_len': 1253, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 56, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 당사동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/dangsa-dong/'}
+{'path': '/guide/dong/sinmyeong-dong/', 'bytes': 15395, 'text_len': 1382, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 58, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 신명동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/sinmyeong-dong/'}
+{'path': '/guide/dong/guyu-dong/', 'bytes': 14489, 'text_len': 1168, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 52, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 구유동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/guyu-dong/'}
+{'path': '/guide/dong/maeam-dong/', 'bytes': 14792, 'text_len': 1257, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 54, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 매암동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/maeam-dong/'}
+{'path': '/guide/dong/sanggae-dong/', 'bytes': 14533, 'text_len': 1161, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 55, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '울산광역시 상개동 생활정보 — 병원·약국·마트·놀이터·버스 | 울산광역시 생활정보', 'canonical': 'https://today-local.com/ulsan/guide/dong/sanggae-dong/'}
+[check] 통과 — 페이지 77개(동·읍·면 67곳 포함)
